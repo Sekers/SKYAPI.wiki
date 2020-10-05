@@ -6,10 +6,10 @@ At present, this module is focused on retrieving information from the Blackbaud 
 
 Future releases will add support for data creation, updates, and deletions.
 
-Currently Supported SKY API Endpoints
+## Currently Supported SKY API Endpoints
 
-- School
-    - [Get-SchoolCourseList](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsCoursesGet)
+### School
+- [Get-SchoolCourseList](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsCoursesGet)
 - [Get-SchoolEducationList](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idEducationGet)
 - [Get-SchoolGradeLevelList](https://developer.sky.blackbaud.com/docs/services/school/operations/v1gradelevelsget)
 - [Get-SchoolLegacyList](https://developer.sky.blackbaud.com/docs/services/school/operations/V1LegacyListsByList_idGet)
