@@ -2,7 +2,7 @@
 
 # Endpoints Currently Supported
 
-t present, this module is focused on retrieving information from the Blackbaud SKY API [School API](https://developer.blackbaud.com/skyapi/apis/school). However, other SKY API endpoints should work.
+At present, this module is focused on retrieving information from the Blackbaud SKY API [School API](https://developer.blackbaud.com/skyapi/apis/school). However, other SKY API endpoints should work.
 
 Future releases will add support for data creation, updates, and deletions.
 
