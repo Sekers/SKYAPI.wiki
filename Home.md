@@ -51,7 +51,7 @@ There are a number of different ways to [install PowerShell modules](https://doc
     `$env:PSModulePath -split ';'`
 
 1. Clone or [download](https://github.com/Sekers/SKYAPI/archive/master.zip) the repo.
-1. Copy the SKYAPI folder to the location you desire. Below are some example locations.
+1. Copy the **SKYAPI** folder to the location you desire. Below are some example locations.
     - PowerShell Desktop (5.1)
         - Current User: [Environment]::GetFolderPath("MyDocuments")\WindowsPowerShell\Modules
         - All Users: $Env:ProgramFiles\WindowsPowerShell\Modules
@@ -60,8 +60,21 @@ There are a number of different ways to [install PowerShell modules](https://doc
         - All Users: $Env:ProgramFiles\PowerShell\Modules
         - All Users (Specific Version Example): $Env:ProgramFiles\PowerShell\7\Modules
 
-## Create a Blackbaud Developer Account
-
-## Create a Blackbaud Project App
-
 ## Configure SKYAPI PowerShell Module
+
+You will need to store a configuration file in a _secure_ location accessible by your application or script. It is a JSON file that looks similar to the following:
+
+    `{
+        "api_subscription_key":  "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "client_id":  "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+        "client_secret":  "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "redirect_uri":  "http://localhost:5000/auth/callback",
+        "authorize_uri":  "https://oauth2.sky.blackbaud.com/authorization",
+        "token_uri":  "https://oauth2.sky.blackbaud.com/token"
+    }`
+
+1. Import the module if necessary: `Import-Module SKYAPI`
+2. Run the Set-SKYAPIConfig cmdlet: `Set-SKYAPIConfig -ConfigPath '.\Sample Usage Script\sky_api_config.json'`
+    - If the file does not already exist, it will automatically be created.
+    - You will be prompted to enter or update these value. You can also pass config values as parameters when running the cmdlet.
+    - An optional `-Silent` parameter will allow you to silently set or update values without being prompted for manual entry.
