@@ -46,7 +46,7 @@ If you use the Blackbaud Education Management platform, you will need to give pe
 
 There are a number of different ways to [install PowerShell modules](https://docs.microsoft.com/en-us/powershell/scripting/developer/module/installing-a-powershell-module). Adjust the directions below depending on your organization's needs and policies.
 
-    **Tip:** Run the following command from the version of PowerShell you plan to use to see your specific locations:
+**Tip:** Run the following command from the version of PowerShell you plan to use to see your specific locations:
     
     `$env:PSModulePath -split ';'`
 
