@@ -20,6 +20,7 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 
 1. Sign up for a Blackbaud developer account at [https://developer.blackbaud.com/signup/](https://developer.blackbaud.com/signup/).
     - We **highly** recommend that you create a Blackbaud account specifically for Blackbaud SKY API development and not use an account tied to a specific person. Ex. skyapi.developer@myorganization.edu.
+    - SKY API requires at least one admin user to be authenticated with [Blackbaud ID](https://developer.blackbaud.com/skyapi/apis/school/blackbaud-id). Your developer account does _not_ need to be an admin, but should also be able to authenticate using Blackbaud ID.
 1. Find and _securely_ document your [subscription key](https://developer.blackbaud.com/skyapi/support/faq#subscription-keys) by going to [https://developer.blackbaud.com/subscriptions/](https://developer.blackbaud.com/subscriptions/). Just use the primary subscription key unless you plan to implement a key rotation schedule.
 1. Create a new application for your project by going to [https://developer.blackbaud.com/apps/](https://developer.blackbaud.com/apps/).
     - Application name: Name for your application (or script).
@@ -30,6 +31,16 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 1. From the new application, document your application ID (OAuth client_id). This is the unique identifier for the application and connects the application to your or customer environments. The value is _not_ sensitive.
 1. From the new application, document your application secret (OAuth client_secret). This is a sensitive value that is used when requesting an access token to call SKY API during the authorization process. Just like subscription keys, the application secret should be kept secure and treated like a password.
 1. From the new application, add the following redirect URI: http://localhost:5000/auth/callback
+
+## Blackbaud SKY API School Endpoints
+
+If you use the Blackbaud Education Management platform, you will need to give permission for your app to access your Blackbaud School organization.
+
+1. Make sure your developer account is a user in your Education Management platform and that it authenticates using its Blackbaud ID.
+1. Follow the instructions at [https://developer.blackbaud.com/skyapi/apis/school/roles-tasks](https://developer.blackbaud.com/skyapi/apis/school/roles-tasks) to give the necessary roles for this user to have access to the School API endpoints and the necessary data. For example, you may decide to add your developer account to the following roles:
+    - SKY API Data Sync
+    - All School
+    - Academic Group Manager
 
 ## Installing the SKYAPI PowerShell Module
 
