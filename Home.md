@@ -76,5 +76,5 @@ You will need to store a configuration file in a _secure_ location accessible by
 1. Import the module, if necessary: `Import-Module SKYAPI`
 2. Run the Set-SKYAPIConfig cmdlet: `Set-SKYAPIConfig -ConfigPath '.\Sample Usage Script\sky_api_config.json'`
     - If the file does not already exist, it will automatically be created.
-    - You will be prompted to enter or update these value. You can also pass config values as parameters when running the cmdlet.
+    - You will be prompted to enter or update these value. You can also pass configuration values as parameters when running the cmdlet.
     - An optional `-Silent` parameter will allow you to silently set or update values without being prompted for manual entry.
