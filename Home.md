@@ -78,3 +78,9 @@ You will need to store a configuration file in a _secure_ location accessible by
     - If the file does not already exist, it will automatically be created.
     - You will be prompted to enter or update these value. You can also pass configuration values as parameters when running the cmdlet.
     - An optional `-Silent` parameter will allow you to silently set or update values without being prompted for manual entry.
+
+# Other Notes
+
+## Cmdlet Parameters
+
+The majority of the SKYAPI module's cmdlets adhere to Microsoft's [Strongly Encouraged Development Guidelines](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/strongly-encouraged-development-guidelines). However, for parameter names that are passed directly to the SKY API endpoints, rather than using Pascal Case we matched the endpoint's parameter naming (typically lowercase with underscores). 
