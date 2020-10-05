@@ -73,7 +73,7 @@ You will need to store a configuration file in a _secure_ location accessible by
         "token_uri":  "https://oauth2.sky.blackbaud.com/token"
     }`
 
-1. Import the module if necessary: `Import-Module SKYAPI`
+1. Import the module, if necessary: `Import-Module SKYAPI`
 2. Run the Set-SKYAPIConfig cmdlet: `Set-SKYAPIConfig -ConfigPath '.\Sample Usage Script\sky_api_config.json'`
     - If the file does not already exist, it will automatically be created.
     - You will be prompted to enter or update these value. You can also pass config values as parameters when running the cmdlet.
