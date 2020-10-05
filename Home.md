@@ -14,6 +14,9 @@ See the sidebar for a list of supported Blackbaud SKY API endpoints.
 
 # Getting Started
 
+1. Sign up for a Blackbaud developer account at [https://developer.blackbaud.com/signup/](https://developer.blackbaud.com/signup/).
+    - We **highly** recommend that you create a Blackbaud account specifically for Blackbaud SKY API development and not use an account tied to a specific person. Ex. skyapi.developer@myorganization.edu.
+
 ## Installing the SKYAPI PowerShell Module
 
 ## Create a Blackbaud Developer Account
