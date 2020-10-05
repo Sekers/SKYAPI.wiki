@@ -1,3 +1,14 @@
+- [Introduction](#introduction)
+- [API Endpoints](#api-endpoints)
+  - [Currently Supported SKY API Endpoints](#currently-supported-sky-api-endpoints)
+- [Getting Started](#getting-started)
+  - [Create a Blackbaud Application](#create-a-blackbaud-application)
+  - [Blackbaud SKY API School Endpoints](#blackbaud-sky-api-school-endpoints)
+  - [Installing the SKYAPI PowerShell Module](#installing-the-skyapi-powershell-module)
+  - [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
+- [Other Notes](#other-notes)
+  - [Cmdlet Parameters](#cmdlet-parameters)
+
 # Introduction
 
 PowerShell Module for the [Blackbaud SKY API](https://developer.blackbaud.com/skyapi/). 
