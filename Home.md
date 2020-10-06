@@ -44,7 +44,7 @@ Creating a Blackbaud application produces a unique set of credentials that is us
     - Application logo: Optional logo when you or others authenticate the application.
     - Application website URL: Your organization's website or another URL specific to your application.
 1. From the new application, document your application ID (OAuth client_id). This is the unique identifier for the application and connects the application to your environment. The value is _not_ sensitive.
-1. From the new application, document your application secret (OAuth client_secret). This is a sensitive value that is used when requesting an access token to call SKY API during the authorization process. Just like subscription keys, the application secret should be kept secure and treated like a password.
+1. From the new application, document your application secret (OAuth client_secret). This is a sensitive value that is used when requesting an access token to call SKY API endpoints during the authorization process. Just like subscription keys, the application secret should be kept secure and treated like a password.
 1. From the new application, add the following redirect URI: http://localhost:5000/auth/callback
 
 ## School Endpoints
