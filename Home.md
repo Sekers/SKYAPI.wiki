@@ -31,7 +31,7 @@ See the sidebar for a list of supported Blackbaud SKY API endpoints.
 
 ## Create a Blackbaud Application
 
-Creating a Blackbaud application produces a unique set of credentials that is used during your authorization process. You should create a separate application for each PowerShell application or script you write that uses the SKYAPI PowerShell module. You can also create an app specifically for use in your personal command-line shell.
+Creating a Blackbaud application produces a unique set of credentials that is used during your authorization process. You should create a separate application for each application or script you write that uses the SKYAPI PowerShell module. You can also create an app specifically for use in your personal command-line shell.
 
 1. Sign up for a Blackbaud developer account at [https://developer.blackbaud.com/signup/](https://developer.blackbaud.com/signup/).
     - We **highly** recommend that you create a Blackbaud account specifically for Blackbaud SKY API development and not use an account tied to a specific person. Ex. skyapi.developer@myorganization.edu.
