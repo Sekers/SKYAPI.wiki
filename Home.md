@@ -7,6 +7,7 @@
   - [Installing the SKYAPI PowerShell Module](#installing-the-skyapi-powershell-module)
   - [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
 - [Other Notes](#other-notes)
+  - [Security](#security)
   - [Cmdlet Parameters](#cmdlet-parameters)
 
 # Introduction
