@@ -63,7 +63,7 @@ There are a number of different ways to [install PowerShell modules](https://doc
 
 **Tip:** Run the following command from the version of PowerShell you plan to use to see your specific locations:
     
-    `$env:PSModulePath -split ';'`
+    $env:PSModulePath -split ';'
 
 1. Clone or [download](https://github.com/Sekers/SKYAPI/archive/master.zip) the repo.
 1. Copy the **SKYAPI** folder to the location you desire. Below are some example locations.
