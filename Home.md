@@ -81,14 +81,14 @@ There are a number of different ways to [install PowerShell modules](https://doc
 
 You will need to store a configuration file in a _secure_ location accessible by your application or script. It is a JSON file that looks similar to the following:
 
-    `{
+    {
         "api_subscription_key":  "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
         "client_id":  "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
         "client_secret":  "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
         "redirect_uri":  "http://localhost:5000/auth/callback",
         "authorize_uri":  "https://oauth2.sky.blackbaud.com/authorization",
         "token_uri":  "https://oauth2.sky.blackbaud.com/token"
-    }`
+    }
 
 1. Import the module, if necessary: `Import-Module SKYAPI`
 2. Run the Set-SKYAPIConfig cmdlet (change your path): `Set-SKYAPIConfig -ConfigPath '.\Sample Usage Script\sky_api_config.json'`
@@ -106,7 +106,7 @@ You will also need to authenticate your application using your Blackbaud develop
     - This is a one-time step unless the refresh token expires (currently [365 days since the last refresh](https://developer.blackbaud.com/skyapi/docs/authorization#token-expiration)). As long as your application connects to the SKY API at least once within the window, you can access the SKY API data indefinitely or until they disconnect your application.
 
 # Sample Script
-    `# Sample Blackbaud SKY API Module Usage Script
+    # Sample Blackbaud SKY API Module Usage Script
     
     # Import the Module.
     Import-Module SKYAPI
@@ -120,7 +120,6 @@ You will also need to authenticate your application using your Blackbaud develop
 
     # Now you are ready to run the cmdlets.
     Get-SchoolLevelList
-    `
 
 # Other Notes
 
