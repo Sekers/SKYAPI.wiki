@@ -75,6 +75,8 @@ There are a number of different ways to [install PowerShell modules](https://doc
 
 ## Configure SKYAPI PowerShell Module
 
+# Configuration File
+
 You will need to store a configuration file in a _secure_ location accessible by your application or script. It is a JSON file that looks similar to the following:
 
     `{
@@ -91,6 +93,8 @@ You will need to store a configuration file in a _secure_ location accessible by
     - If the file does not already exist, it will automatically be created.
     - You will be prompted to enter or update these value. You can also pass configuration values as parameters when running the cmdlet.
     - An optional `-Silent` parameter will allow you to silently set or update values without being prompted for manual entry.
+
+# Tokens File
 
 You will also need to authenticate your application using your Blackbaud developer account. Once authenticated, a tokens file will be stored in the _secure_ location of your choosing, accessible by your application or script. Make sure you run the authentication cmdlet as the principal (user account) that the script or application will run under (otherwise the application will not be able to decrypt the tokens file).
 
@@ -121,7 +125,7 @@ You will also need to authenticate your application using your Blackbaud develop
 ## Security
 
 * The Config JSON file (e.g., sky_api_config.json): Stored in plain text. This file contains sensitive information, such as your application secret, and should be kept secure and treated like a password.
-* The Tokens JSON file (e.g., Key.json): Stored as a [System.Security.SecureString](https://social.technet.microsoft.com/wiki/contents/articles/4546.working-with-passwords-secure-strings-and-credentials-in-windows-powershell.aspx). This type is like the usual string, but its content are encrypted. It uses reversible encrypting so the password can be decrypted when needed, but only by the principal that encrypted it.
+* The Tokens JSON file (e.g., Key.json): Stored as a [System.Security.SecureString](https://social.technet.microsoft.com/wiki/contents/articles/4546.working-with-passwords-secure-strings-and-credentials-in-windows-powershell.aspx). This type is like the usual string, but its content is encrypted. It uses reversible encrypting so the password can be decrypted when needed, but _only by the principal that encrypted it_.
 
 ## Cmdlet Parameters
 
