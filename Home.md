@@ -3,7 +3,7 @@
   - [Currently Supported SKY API Endpoints](#currently-supported-sky-api-endpoints)
 - [Getting Started](#getting-started)
   - [Create a Blackbaud Application](#create-a-blackbaud-application)
-  - [Blackbaud SKY API School Endpoints](#school-endpoints)
+  - [School Endpoints](#school-endpoints)
   - [Installing the SKYAPI PowerShell Module](#installing-the-skyapi-powershell-module)
   - [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
 - [Other Notes](#other-notes)
