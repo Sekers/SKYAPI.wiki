@@ -40,7 +40,7 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 1. Create a new application for your project by going to [https://developer.blackbaud.com/apps/](https://developer.blackbaud.com/apps/).
     - Application name: Name for your application (or script).
     - Application details: Description of the application.
-    - Organization name: The name of your organization
+    - Organization name: The name of your organization.
     - Application logo: Optional logo when you or others authenticate the application.
     - Application website URL: Your organization's website or another URL specific to your application.
 1. From the new application, document your application ID (OAuth client_id). This is the unique identifier for the application and connects the application to your or customer environments. The value is _not_ sensitive.
