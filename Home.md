@@ -103,7 +103,7 @@ You will also need to authenticate your application using an account that has ac
 1. Import the module, if necessary: `Import-Module SKYAPI`
 1. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json"`
 1. Run the Connect-SKYAPI cmdlet with the 'ForceReauthentication' parameter: `Connect-SKYAPI -ForceReauthentication`
-    - You will be asked to authenticate using your Blackbaud developer account. If the file does not already exist, it will automatically be created.
+    - You will be asked to authenticate using the desired Blackbaud account that has access to your organization's data. If the file does not already exist, it will automatically be created.
     - This is a one-time step unless the refresh token expires (currently [365 days since the last refresh](https://developer.blackbaud.com/skyapi/docs/authorization#token-expiration)). As long as your application connects to the SKY API at least once within the window, you can access the SKY API data indefinitely or until you disconnect the application.
 
 # Sample Script
