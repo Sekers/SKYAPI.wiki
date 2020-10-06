@@ -90,7 +90,29 @@ You will need to store a configuration file in a _secure_ location accessible by
     - You will be prompted to enter or update these value. You can also pass configuration values as parameters when running the cmdlet.
     - An optional `-Silent` parameter will allow you to silently set or update values without being prompted for manual entry.
 
+# Sample Script
+    `# Sample Blackbaud SKY API Module Usage Script
+    
+    # Import the Module.
+    Import-Module SKYAPI
+    
+    <#
+        Set the Necessary File Paths.
+        Both These *MUST* Be Set Prior to Running Commands.
+    #>
+    Set-SKYAPIConfigFilePath -Path "$PSScriptRoot\sky_api_config.json" # The location where you placed your Blackbaud SKY API configuration file.
+    Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json" # The location where you want the access and refresh tokens to be stored.
+
+    # Now you are ready to run the cmdlets.
+    Get-SchoolLevelList
+    `
+
 # Other Notes
+
+## Security
+
+* The Config JSON file (e.g., sky_api_config.json): Stored in plain text. This file contains sensitive information, such as your application secret, and should be kept secure and treated like a password.
+* The Tokens JSON file (e.g., Key.json): Stored as a [System.Security.SecureString](https://social.technet.microsoft.com/wiki/contents/articles/4546.working-with-passwords-secure-strings-and-credentials-in-windows-powershell.aspx). This type is like the usual string, but its content are encrypted. It uses reversible encrypting so the password can be decrypted when needed, but only by the principal that encrypted it.
 
 ## Cmdlet Parameters
 
