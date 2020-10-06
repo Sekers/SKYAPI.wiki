@@ -2,7 +2,7 @@
 - [API Endpoints](#api-endpoints)
   - [Currently Supported SKY API Endpoints](#currently-supported-sky-api-endpoints)
 - [Getting Started](#getting-started)
-  - [Create a Blackbaud Application](#create-a-blackbaud-application)
+  - [Create Blackbaud Application](#create-blackbaud-application)
   - [School Endpoints](#school-endpoints)
   - [Installing the SKYAPI PowerShell Module](#installing-the-skyapi-powershell-module)
 - [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
@@ -29,7 +29,7 @@ See the sidebar for a list of supported Blackbaud SKY API endpoints.
 
 # Getting Started
 
-## Create a Blackbaud Application
+## Create Blackbaud Application
 
 Creating a Blackbaud application produces a unique set of credentials that is used during your authorization process. You should create a separate application for each application or script you write that uses the SKYAPI PowerShell module. You can also create an app specifically for use in your personal command-line shell.
 
