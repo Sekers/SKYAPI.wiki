@@ -5,7 +5,9 @@
   - [Create a Blackbaud Application](#create-a-blackbaud-application)
   - [School Endpoints](#school-endpoints)
   - [Installing the SKYAPI PowerShell Module](#installing-the-skyapi-powershell-module)
-  - [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
+- [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
+  - Configuration File(#configuration-file)
+  - Tokens File(#tokens-file)
 - [Other Notes](#other-notes)
   - [Security](#security)
   - [Cmdlet Parameters](#cmdlet-parameters)
@@ -73,9 +75,9 @@ There are a number of different ways to [install PowerShell modules](https://doc
         - All Users: $Env:ProgramFiles\PowerShell\Modules
         - All Users (Specific Version Example): $Env:ProgramFiles\PowerShell\7\Modules
 
-## Configure SKYAPI PowerShell Module
+# Configure SKYAPI PowerShell Module
 
-# Configuration File
+## Configuration File
 
 You will need to store a configuration file in a _secure_ location accessible by your application or script. It is a JSON file that looks similar to the following:
 
@@ -94,7 +96,7 @@ You will need to store a configuration file in a _secure_ location accessible by
     - You will be prompted to enter or update these value. You can also pass configuration values as parameters when running the cmdlet.
     - An optional `-Silent` parameter will allow you to silently set or update values without being prompted for manual entry.
 
-# Tokens File
+## Tokens File
 
 You will also need to authenticate your application using your Blackbaud developer account. Once authenticated, a tokens file will be stored in the _secure_ location of your choosing, accessible by your application or script. Make sure you run the authentication cmdlet as the principal (user account) that the script or application will run under (otherwise the application will not be able to decrypt the tokens file).
 
