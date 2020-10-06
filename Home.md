@@ -3,7 +3,7 @@
   - [Currently Supported SKY API Endpoints](#currently-supported-sky-api-endpoints)
 - [Getting Started](#getting-started)
   - [Create a Blackbaud Application](#create-a-blackbaud-application)
-  - [Blackbaud SKY API School Endpoints](#blackbaud-sky-api-school-endpoints)
+  - [Blackbaud SKY API School Endpoints](#school-endpoints)
   - [Installing the SKYAPI PowerShell Module](#installing-the-skyapi-powershell-module)
   - [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
 - [Other Notes](#other-notes)
@@ -43,7 +43,7 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 1. From the new application, document your application secret (OAuth client_secret). This is a sensitive value that is used when requesting an access token to call SKY API during the authorization process. Just like subscription keys, the application secret should be kept secure and treated like a password.
 1. From the new application, add the following redirect URI: http://localhost:5000/auth/callback
 
-## Blackbaud SKY API School Endpoints
+## School Endpoints
 
 If you use the Blackbaud Education Management platform, you will need to give permission for your app to access your Blackbaud School organization.
 
