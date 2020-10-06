@@ -43,7 +43,7 @@ Creating a Blackbaud application produces a unique set of credentials that is us
     - Organization name: The name of your organization.
     - Application logo: Optional logo when you or others authenticate the application.
     - Application website URL: Your organization's website or another URL specific to your application.
-1. From the new application, document your application ID (OAuth client_id). This is the unique identifier for the application and connects the application to your or customer environments. The value is _not_ sensitive.
+1. From the new application, document your application ID (OAuth client_id). This is the unique identifier for the application and connects the application to your environment. The value is _not_ sensitive.
 1. From the new application, document your application secret (OAuth client_secret). This is a sensitive value that is used when requesting an access token to call SKY API during the authorization process. Just like subscription keys, the application secret should be kept secure and treated like a password.
 1. From the new application, add the following redirect URI: http://localhost:5000/auth/callback
 
@@ -104,7 +104,7 @@ You will also need to authenticate your application using your Blackbaud develop
 1. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json"`
 1. Run the Connect-SKYAPI cmdlet with the 'ForceReauthentication' parameter: `Connect-SKYAPI -ForceReauthentication`
     - If the file does not already exist, it will automatically be created and you will be asked to authenticate using your Blackbaud developer account.
-    - This is a one-time step unless the refresh token expires (currently [365 days since the last refresh](https://developer.blackbaud.com/skyapi/docs/authorization#token-expiration)). As long as your application connects to the SKY API at least once within the window, you can access the SKY API data indefinitely or until your or your customers disconnect the application.
+    - This is a one-time step unless the refresh token expires (currently [365 days since the last refresh](https://developer.blackbaud.com/skyapi/docs/authorization#token-expiration)). As long as your application connects to the SKY API at least once within the window, you can access the SKY API data indefinitely or until you disconnect the application.
 
 # Sample Script
     # Sample Blackbaud SKY API Module Usage Script
