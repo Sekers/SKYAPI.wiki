@@ -137,5 +137,5 @@ The majority of the SKYAPI module's cmdlets adhere to Microsoft's [Strongly Enco
 
 The [SKY API](https://developer.blackbaud.com/skyapi/apis) has some shortcomings. Especially for the [School API](https://developer.blackbaud.com/skyapi/apis/school), there are some known limitations.
 
-- School Section API endpoints only return Academic sections. Currently, the only way to retrieve advisories is using the Get-SchoolLegacyList cmdlet.
+- School Section API endpoints only return Academic sections. Currently, the only way to retrieve Advisories is using the Get-SchoolLegacyList cmdlet. Don't forget to give the SKY API role(s) access to the list you are pulling data from.
 - Get-SchoolStudentEnrollmentList only lists the head teacher (no co-teachers) and only their first and last name (no User ID). There are ways to work around this, and an example script will be posted soon.
