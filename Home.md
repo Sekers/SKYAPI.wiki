@@ -9,6 +9,7 @@
 - [Other Notes](#other-notes)
   - [Security](#security)
   - [Cmdlet Parameters](#cmdlet-parameters)
+  - [Known SKY API Limitations](#known-sky-api-limitations)
 
 # Introduction
 
