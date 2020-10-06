@@ -19,7 +19,7 @@ PowerShell Module for the [Blackbaud SKY API](https://developer.blackbaud.com/sk
 
 # API Endpoints
 
-At present, this module is focused on retrieving information from the Blackbaud SKY API [School API](https://developer.blackbaud.com/skyapi/apis/school). However, this module has been built so that other SKY API endpoints can easily be added in.
+At present, this module is focused on retrieving information from the Blackbaud SKY API [School API](https://developer.blackbaud.com/skyapi/apis/school). However, it has been built so that other SKY API endpoints can easily be added in.
 
 Future releases will add support for data creation, updates, and deletions.
 
