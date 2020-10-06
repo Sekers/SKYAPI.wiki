@@ -117,4 +117,11 @@ You will need to store a configuration file in a _secure_ location accessible by
 
 ## Cmdlet Parameters
 
-The majority of the SKYAPI module's cmdlets adhere to Microsoft's [Strongly Encouraged Development Guidelines](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/strongly-encouraged-development-guidelines). However, for parameter names that are passed directly to the SKY API endpoints, rather than using Pascal Case we matched the endpoint's parameter naming (typically lowercase with underscores). 
+The majority of the SKYAPI module's cmdlets adhere to Microsoft's [Strongly Encouraged Development Guidelines](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/strongly-encouraged-development-guidelines). However, for parameter names that are passed directly to the SKY API endpoints, rather than using Pascal Case we matched the endpoint's parameter naming (typically lowercase with underscores).
+
+## Known SKY API Limitations
+
+The [SKY API](https://developer.blackbaud.com/skyapi/apis) has some shortcomings. Especially for the [School API](https://developer.blackbaud.com/skyapi/apis/school), there are some known limitations.
+
+- School Section API endpoints only return Academic sections. Currently, the only way to retrieve advisories is using the Get-SchoolLegacyList cmdlet.
+- Get-SchoolStudentEnrollmentList only lists the head teacher (no co-teachers) and only their first and last name (no User ID). There are ways to work around this, and an example script will be posted soon.
