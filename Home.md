@@ -49,10 +49,10 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 
 ## School Endpoints
 
-If you use the Blackbaud Education Management platform, you will need to give permission for your app to access your Blackbaud School organization.
+If you use the Blackbaud Education Management platform, you will need to give permission for your app to access your Blackbaud School organization's data. If this is an internal script or app, the account used can be the same as your developer account to maintain simplicity. Otherwise, a different account can be used. 
 
-1. Make sure your developer account is a user in your Education Management platform and that it authenticates using its Blackbaud ID.
-1. Follow the instructions at [https://developer.blackbaud.com/skyapi/apis/school/roles-tasks](https://developer.blackbaud.com/skyapi/apis/school/roles-tasks) to give the necessary roles for this user to have access to the School API endpoints and the necessary data. For example, you may decide to add your developer account to the following roles:
+1. Make sure the account used to access your organization data is a user in your Education Management platform and that it authenticates using its Blackbaud ID.
+1. Follow the instructions at [https://developer.blackbaud.com/skyapi/apis/school/roles-tasks](https://developer.blackbaud.com/skyapi/apis/school/roles-tasks) to give the necessary roles for this user to have access to the School API endpoints and the necessary data (some endpoints require additional role permissions such as Academic Group Manager or Schedule Manager). For example, you may decide to add your account to the following roles:
     - SKY API Data Sync
     - All School
     - Academic Group Manager
@@ -98,7 +98,7 @@ You will need to store a configuration file in a _secure_ location accessible by
 
 ## Tokens File
 
-You will also need to authenticate your application using your Blackbaud developer account. Once authenticated, a tokens file will be stored in the _secure_ location of your choosing, accessible by your application or script. Make sure you run the authentication cmdlet as the principal (user account) that the script or application will run under, otherwise the application will not be able to decrypt the tokens file.
+You will also need to authenticate your application using the account that has access to your organization's data. Once authenticated, a tokens file will be stored in the _secure_ location of your choosing, accessible by your application or script. Make sure you run the authentication cmdlet as the principal (user account) that the script or application will run under, otherwise the application will not be able to decrypt the tokens file.
 
 1. Import the module, if necessary: `Import-Module SKYAPI`
 1. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json"`
