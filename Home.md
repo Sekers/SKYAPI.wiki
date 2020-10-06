@@ -98,7 +98,7 @@ You will need to store a configuration file in a _secure_ location accessible by
 
 ## Tokens File
 
-You will also need to authenticate your application using your Blackbaud developer account. Once authenticated, a tokens file will be stored in the _secure_ location of your choosing, accessible by your application or script. Make sure you run the authentication cmdlet as the principal (user account) that the script or application will run under (otherwise the application will not be able to decrypt the tokens file).
+You will also need to authenticate your application using your Blackbaud developer account. Once authenticated, a tokens file will be stored in the _secure_ location of your choosing, accessible by your application or script. Make sure you run the authentication cmdlet as the principal (user account) that the script or application will run under, otherwise the application will not be able to decrypt the tokens file.
 
 1. Import the module, if necessary: `Import-Module SKYAPI`
 2. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json"`
