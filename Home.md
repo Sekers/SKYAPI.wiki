@@ -87,10 +87,17 @@ You will need to store a configuration file in a _secure_ location accessible by
     }`
 
 1. Import the module, if necessary: `Import-Module SKYAPI`
-2. Run the Set-SKYAPIConfig cmdlet: `Set-SKYAPIConfig -ConfigPath '.\Sample Usage Script\sky_api_config.json'`
+2. Run the Set-SKYAPIConfig cmdlet (change your path): `Set-SKYAPIConfig -ConfigPath '.\Sample Usage Script\sky_api_config.json'`
     - If the file does not already exist, it will automatically be created.
     - You will be prompted to enter or update these value. You can also pass configuration values as parameters when running the cmdlet.
     - An optional `-Silent` parameter will allow you to silently set or update values without being prompted for manual entry.
+
+You will also need to authenticate your application using your Blackbaud developer account. Once authenticated, a tokens file will be stored in the _secure_ location of your choosing, accessible by your application or script. Make sure you run the authentication cmdlet as the principal (user account) that the script or application will run under (otherwise the application will not be able to decrypt the tokens file).
+
+1. Import the module, if necessary: `Import-Module SKYAPI`
+2. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json"`
+    - If the file does not already exist, it will automatically be created and you will be asked to authenticate using your Blackbaud developer account.
+    - This is a one-time step unless the refresh token expires (currently [365 days since the last refresh](https://developer.blackbaud.com/skyapi/docs/authorization#token-expiration)). As long as your application connects to the SKY API at least once within the window, you can access the SKY API data indefinitely or until they disconnect your application.
 
 # Sample Script
     `# Sample Blackbaud SKY API Module Usage Script
