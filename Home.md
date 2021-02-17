@@ -35,7 +35,7 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 
 1. Sign up for a Blackbaud developer account at [https://developer.blackbaud.com/signup/](https://developer.blackbaud.com/signup/).
     - We **highly** recommend that you create a Blackbaud account specifically for Blackbaud SKY API development and not use an account tied to a specific person. Ex. skyapi.developer@myorganization.edu.
-    - SKY API requires at least one admin user to be authenticated with [Blackbaud ID](https://developer.blackbaud.com/skyapi/apis/school/blackbaud-id) to approve developer account access to your organization. Your developer account does _not_ need to be an admin, but should also be able to authenticate using Blackbaud ID.
+    - SKY API requires at least one admin user to be authenticated with [Blackbaud ID](https://developer.blackbaud.com/skyapi/apis/school/blackbaud-id). Your developer account does _not_ need to be an admin, but should also be able to authenticate using Blackbaud ID.
 1. Find and _securely_ document your [subscription key](https://developer.blackbaud.com/skyapi/support/faq#subscription-keys) by going to [https://developer.blackbaud.com/subscriptions/](https://developer.blackbaud.com/subscriptions/). Just use the primary subscription key unless you plan to implement a key rotation schedule.
 1. Create a new application for your project by going to [https://developer.blackbaud.com/apps/](https://developer.blackbaud.com/apps/).
     - Application name: Name for your application (or script).
