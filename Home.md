@@ -101,7 +101,7 @@ You will need to store a configuration file in a _secure_ location accessible by
 You will also need to authenticate your application using an account that has access to your organization's data. If using the School API, see the [School Endpoints](#school-endpoints) section for further information. Once authenticated, a tokens file will be stored in the _secure_ location of your choosing, accessible by your application or script. Make sure you run the authentication cmdlet as the principal (user account) that the script or application will run under, otherwise the application will not be able to decrypt the tokens file.
 
 1. Import the module, if necessary: `Import-Module SKYAPI`
-1. Run the Set-SKYAPIConfigFilePath cmdlet (change your path): `Set-SKYAPIConfigFilePath -Path ""$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\sky_api_config.json"
+1. Run the Set-SKYAPIConfigFilePath cmdlet (change your path): `Set-SKYAPIConfigFilePath -Path ""$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\sky_api_config.json"`
 1. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json"`
 1. Run the Connect-SKYAPI cmdlet with the 'ForceReauthentication' parameter: `Connect-SKYAPI -ForceReauthentication`
     - You will be asked to authenticate using the desired Blackbaud account that has access to your organization's data. If the file does not already exist, it will automatically be created.
