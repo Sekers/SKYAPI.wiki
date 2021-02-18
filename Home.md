@@ -3,11 +3,13 @@
   - [Currently Supported SKY API Endpoints](#currently-supported-sky-api-endpoints)
 - [Getting Started](#getting-started)
   - [Create Blackbaud Application](#create-blackbaud-application)
-  - [School Endpoints](#school-endpoints)
+  - [Authorize Blackbaud Application](#authorize-blackbaud-application)
+    - [School Endpoints](#school-endpoints)
   - [Installing the SKYAPI PowerShell Module](#installing-the-skyapi-powershell-module)
 - [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
   - [Configuration File](#configuration-file)
   - [Tokens File](#tokens-file)
+- [Sample Script](#sample-script)
 - [Other Notes](#other-notes)
   - [Security](#security)
   - [Cmdlet Parameters](#cmdlet-parameters)
@@ -47,9 +49,20 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 1. From the new application, document your application secret (OAuth client_secret). This is a sensitive value that is used when requesting an access token to call SKY API endpoints during the authorization process. Just like subscription keys, the application secret should be kept secure and treated like a password.
 1. From the new application, add the following redirect URI: http://localhost:5000/auth/callback
 
-## School Endpoints
+## Authorize Blackbaud Application
 
-If you use the Blackbaud Education Management platform, you will need to give permission for your app to access your Blackbaud School organization's data. If this is an internal script or app, the account used can be the same as your developer account to maintain simplicity. Otherwise, a different account can be used. 
+A Blackbaud environment admin need to allow users in their organization to use the created application by [adding it as an available app](https://developer.blackbaud.com/skyapi/apis/school/connect-app). Admins can access the applications management area under the "Control panel" menu from their product's web app or by using the following direct links:
+* **Financial Edge NXT:** [https://host.nxt.blackbaud.com/connected-apps/?svcid=fenxt](https://host.nxt.blackbaud.com/connected-apps/?svcid=fenxt)
+* **Raiser's Edge NXT:** [https://host.nxt.blackbaud.com/connected-apps/?svcid=renxt](https://host.nxt.blackbaud.com/connected-apps/?svcid=renxt)
+* **Education:** https://host.nxt.blackbaud.com/connected-apps/?svcid=edu
+
+1. From the application management area for your Blackbaud product, choose to connect an app.
+1. Enter the created application ID to connect it to your organization.
+1. Verify that it is listed on the "Connected apps" page.
+
+### School Endpoints
+
+If you use the Blackbaud Education Management platform, you will need to give additional permission for your app to access your Blackbaud School organization's data. If this is an internal script or app, the account used can be the same as your developer account to maintain simplicity. Otherwise, a different account can be used. 
 
 1. Make sure the account used to access your organization data is a user in your Education Management platform and that it authenticates using its Blackbaud ID.
 1. Follow the instructions at [https://developer.blackbaud.com/skyapi/apis/school/roles-tasks](https://developer.blackbaud.com/skyapi/apis/school/roles-tasks) to give the necessary roles for this user to have access to the School API endpoints and the necessary data (some endpoints require additional role permissions such as Academic Group Manager or Schedule Manager). For example, you may decide to add your account to the following roles:
