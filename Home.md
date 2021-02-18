@@ -51,7 +51,7 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 
 ## Authorize Blackbaud Application
 
-A Blackbaud environment admin need to allow users in their organization to use the created application by [adding it as an available app](https://developer.blackbaud.com/skyapi/apis/school/connect-app). Admins can access the applications management area under the "Control panel" menu from their product's web app or by using the following direct links:
+A Blackbaud environment admin needs to allow users in their organization to use the created application by [adding it as an available app](https://developer.blackbaud.com/skyapi/apis/school/connect-app). Admins can access the applications management area under the "Control panel" menu from their product's web app or by using the following direct links:
 * **Financial Edge NXT:** [https://host.nxt.blackbaud.com/connected-apps/?svcid=fenxt](https://host.nxt.blackbaud.com/connected-apps/?svcid=fenxt)
 * **Raiser's Edge NXT:** [https://host.nxt.blackbaud.com/connected-apps/?svcid=renxt](https://host.nxt.blackbaud.com/connected-apps/?svcid=renxt)
 * **Education:** https://host.nxt.blackbaud.com/connected-apps/?svcid=edu
