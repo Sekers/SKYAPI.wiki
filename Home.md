@@ -51,12 +51,9 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 
 ## Authorize Blackbaud Application
 
-Blackbaud environment admins must allow users in their organization to use the created application by [adding it as an available app](https://developer.blackbaud.com/skyapi/apis/school/connect-app). Admins can access the applications management area under the "Control panel" menu from their product's web app or by using the following direct links:
-* **Financial Edge NXT:** [https://host.nxt.blackbaud.com/connected-apps/?svcid=fenxt](https://host.nxt.blackbaud.com/connected-apps/?svcid=fenxt)
-* **Raiser's Edge NXT:** [https://host.nxt.blackbaud.com/connected-apps/?svcid=renxt](https://host.nxt.blackbaud.com/connected-apps/?svcid=renxt)
-* **Education:** https://host.nxt.blackbaud.com/connected-apps/?svcid=edu
+Blackbaud environment admins must allow users in their organization to use the created application by [adding it as an available app](https://developer.blackbaud.com/skyapi/apis/school/connect-app).
 
-1. From the application management area for your Blackbaud product, choose to connect an app.
+1. From [Blackbaud Marketplace](https://app.blackbaud.com/marketplace), choose to connect an app.
 1. Enter the created application ID to connect it to your organization.
 1. Verify that it is listed on the "Connected apps" page.
 
