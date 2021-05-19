@@ -53,7 +53,8 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 
 Blackbaud environment admins must allow users in their organization to use the created application by [adding it as an available app](https://developer.blackbaud.com/skyapi/apis/school/connect-app).
 
-1. From the [Blackbaud Marketplace](https://app.blackbaud.com/marketplace), select the **Manage** menu option and choose to connect an app.
+1. From the [Blackbaud Marketplace](https://app.blackbaud.com/marketplace), log in with a Blackbaud environment admin account.
+1. Select the **Manage** menu option and choose to connect an app.
 1. Enter the created application ID to connect it to your organization.
 1. Verify that it is listed on the "Connected apps" page.
 
