@@ -131,7 +131,7 @@ You will also need to authenticate your application using an account that has ac
     Set-SKYAPIConfigFilePath -Path "$PSScriptRoot\sky_api_config.json" # The location where you placed your Blackbaud SKY API configuration file.
     Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json" # The location where you want the access and refresh tokens to be stored.
 
-    # Connect to the API and authorize if necessary (1st run, etc.)
+    # Connect to the API and authorize if necessary (1st run, etc.).
     Connect-SKYAPI
 
     # Now you are ready to run the cmdlets.
