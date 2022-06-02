@@ -37,7 +37,7 @@ Creating a Blackbaud application produces a unique set of credentials that is us
 
 1. Sign up for a Blackbaud developer account at [https://developer.blackbaud.com/signup/](https://developer.blackbaud.com/signup/).
     - We **highly** recommend that you create a Blackbaud account specifically for Blackbaud SKY API development and not use an account tied to a specific person. Ex. skyapi.developer@myorganization.edu.
-    - SKY API requires at least one admin user to be authenticated with [Blackbaud ID](https://developer.blackbaud.com/skyapi/apis/school/blackbaud-id) to authorize apps. Your developer account does _not_ need to be an admin, but should also be able to authenticate using Blackbaud ID.
+    - SKY API requires at least one admin user to be authenticated with [Blackbaud ID](https://developer.blackbaud.com/skyapi/apis/school/blackbaud-id) to authorize apps for your organization/environment. Your developer account does _not_ need to be an admin, but should also be able to authenticate using Blackbaud ID.
 1. Find and _securely_ document your [subscription key](https://developer.blackbaud.com/skyapi/support/faq#subscription-keys) by going to [https://developer.blackbaud.com/subscriptions/](https://developer.blackbaud.com/subscriptions/). Just use the primary subscription key unless you plan to implement a key rotation schedule.
 1. Create a new application for your project by going to [https://developer.blackbaud.com/apps/](https://developer.blackbaud.com/apps/).
     - Application name: Name for your application (or script).
@@ -115,7 +115,7 @@ You will also need to authenticate your application using an account that has ac
 1. Run the Set-SKYAPIConfigFilePath cmdlet (change your path): `Set-SKYAPIConfigFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\sky_api_config.json"`
 1. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json"`
 1. Run the Connect-SKYAPI cmdlet with the 'ForceReauthentication' parameter: `Connect-SKYAPI -ForceReauthentication`
-    - You will be asked to authenticate using the desired Blackbaud account that has access to your organization's data. If the file does not already exist, it will automatically be created.
+    - You will be asked to authenticate using the desired Blackbaud account that has access to your organization's data. Your access and refresh tokens will be stored in the file path you peviously specified and updated as necessary. If the file does not already exist, it will automatically be created.
     - This is a one-time step unless the refresh token expires (currently [365 days since the last refresh](https://developer.blackbaud.com/skyapi/docs/authorization#token-expiration)). As long as your application connects to the SKY API at least once within the window, you can access the SKY API data indefinitely or until you disconnect the application.
 
 # Sample Script
