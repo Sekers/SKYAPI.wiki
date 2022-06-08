@@ -113,7 +113,7 @@ You will also need to authenticate your application using an account that has ac
 
 1. Import the module, if necessary: `Import-Module SKYAPI`
 1. Run the Set-SKYAPIConfigFilePath cmdlet (change your path): `Set-SKYAPIConfigFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\sky_api_config.json"`
-1. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json"`
+1. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\skyapi_key.json"`
 1. Run the Connect-SKYAPI cmdlet with the 'ForceReauthentication' parameter: `Connect-SKYAPI -ForceReauthentication`
     - You will be asked to authenticate using the desired Blackbaud account that has access to your organization's data. Your access and refresh tokens will be stored in the file path you peviously specified and updated as necessary. If the file does not already exist, it will automatically be created.
     - This is a one-time step unless the refresh token expires (currently [365 days since the last refresh](https://developer.blackbaud.com/skyapi/docs/authorization#token-expiration)). As long as your application connects to the SKY API at least once within the window, you can access the SKY API data indefinitely or until you disconnect the application.
@@ -129,7 +129,7 @@ You will also need to authenticate your application using an account that has ac
         Both These *MUST* Be Set Prior to Running Commands.
     #>
     Set-SKYAPIConfigFilePath -Path "$PSScriptRoot\sky_api_config.json" # The location where you placed your Blackbaud SKY API configuration file.
-    Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\Key.json" # The location where you want the access and refresh tokens to be stored.
+    Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\skyapi_key.json" # The location where you want the access and refresh tokens to be stored.
 
     # Connect to the API and authorize if necessary (1st run, etc.).
     Connect-SKYAPI
@@ -142,7 +142,7 @@ You will also need to authenticate your application using an account that has ac
 ## Security
 
 * The Config JSON file (e.g., sky_api_config.json): Stored in plain text. This file contains sensitive information, such as your application secret, and should be kept secure and treated like a password.
-* The Tokens JSON file (e.g., Key.json): Stored as a [System.Security.SecureString](https://social.technet.microsoft.com/wiki/contents/articles/4546.working-with-passwords-secure-strings-and-credentials-in-windows-powershell.aspx). This type is like the usual string, but its content is encrypted. It uses reversible encrypting so the password can be decrypted when needed, but _only by the principal that encrypted it_.
+* The Tokens JSON file (e.g., skyapi_key.json): Stored as a [System.Security.SecureString](https://social.technet.microsoft.com/wiki/contents/articles/4546.working-with-passwords-secure-strings-and-credentials-in-windows-powershell.aspx). This type is like the usual string, but its content is encrypted. It uses reversible encrypting so the password can be decrypted when needed, but _only by the principal that encrypted it_.
 
 ## Cmdlet Parameters
 
