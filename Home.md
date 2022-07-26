@@ -112,8 +112,8 @@ You will need to store a configuration file in a _secure_ location accessible by
 You will also need to authenticate your application using an account that has access to your organization's data. If using the School API, see the [School Endpoints](#school-endpoints) section for further information. Once authenticated, a tokens file will be stored in the _secure_ location of your choosing, accessible by your application or script. Make sure you run the authentication cmdlet as the principal (user account) that the script or application will run under, otherwise the application will not be able to decrypt the tokens file.
 
 1. Import the module, if necessary: `Import-Module SKYAPI`
-1. Run the Set-SKYAPIConfigFilePath cmdlet (change your path): `Set-SKYAPIConfigFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\sky_api_config.json"`
-1. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\skyapi_key.json"`
+1. Run the Set-SKYAPIConfigFilePath cmdlet (change your path): `Set-SKYAPIConfigFilePath -Path "$env:USERPROFILE\SKYAPI\sky_api_config.json"`
+1. Run the Set-SKYAPITokensFilePath cmdlet (change your path): `Set-SKYAPITokensFilePath -Path "$env:USERPROFILE\SKYAPI\skyapi_key.json"`
 1. Run the Connect-SKYAPI cmdlet with the 'ForceReauthentication' parameter: `Connect-SKYAPI -ForceReauthentication`
     - You will be asked to authenticate using the desired Blackbaud account that has access to your organization's data. Your access and refresh tokens will be stored in the file path you peviously specified and updated as necessary. If the file does not already exist, it will automatically be created.
     - This is a one-time step unless the refresh token expires (currently [365 days since the last refresh](https://developer.blackbaud.com/skyapi/docs/authorization#token-expiration)). As long as your application connects to the SKY API at least once within the window, you can access the SKY API data indefinitely or until you disconnect the application.
@@ -129,7 +129,7 @@ You will also need to authenticate your application using an account that has ac
         Both These *MUST* Be Set Prior to Running Commands.
     #>
     Set-SKYAPIConfigFilePath -Path "$PSScriptRoot\sky_api_config.json" # The location where you placed your Blackbaud SKY API configuration file.
-    Set-SKYAPITokensFilePath -Path "$env:HOMEDRIVE$env:HOMEPATH\SKYAPI\skyapi_key.json" # The location where you want the access and refresh tokens to be stored.
+    Set-SKYAPITokensFilePath -Path "$env:USERPROFILE\SKYAPI\skyapi_key.json" # The location where you want the access and refresh tokens to be stored.
 
     # Connect to the API and authorize if necessary (1st run, etc.).
     Connect-SKYAPI
