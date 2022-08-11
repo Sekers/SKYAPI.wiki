@@ -1,1 +1,1 @@
-Need more help or want to discuss the module? Go to the [Grimadmin.com SKYAPI PowerShell Module Forum](https://www.grimadmin.com/forum/index.php?forum=7)
+Need more help or want to discuss the module? Submit an [Issue](https://github.com/Sekers/SKYAPI/issues) or discuss over at the [Grimadmin.com SKYAPI PowerShell Module Forum](https://www.grimadmin.com/forum/index.php?forum=7)
