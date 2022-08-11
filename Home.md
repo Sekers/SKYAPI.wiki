@@ -99,7 +99,7 @@ Run one of the following commands from the PowerShell console of the version of 
     # Specify an Older Version Example
     Install-Module -Name SKYAPI -AllowPrerelease -RequiredVersion 0.2.7
 
-    # Updating an Already Installed Module to the Latest Version
+    # Update an Already Installed Module to the Latest Version
     Update-Module -Name SKYAPI
 
 ### Manually Install Module Files
