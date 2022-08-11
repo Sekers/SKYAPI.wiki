@@ -5,7 +5,9 @@
   - [Create Blackbaud Application](#create-blackbaud-application)
   - [Authorize Blackbaud Application](#authorize-blackbaud-application)
     - [School Endpoints](#school-endpoints)
-  - [Installing the SKYAPI PowerShell Module](#installing-the-skyapi-powershell-module)
+  - [Installing SKYAPI PowerShell Module](#installing-skyapi-powershell-module)
+    - [Install From PowerShell Gallery](#install-from-powershell-gallery)
+    - [Manually Install the Module Files](#manually-install-module-files)
 - [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
   - [Configuration File](#configuration-file)
   - [Tokens File](#tokens-file)
@@ -68,10 +70,39 @@ If you use the Blackbaud Education Management platform, you will need to give ad
     - All School
     - Academic Group Manager
 
-## Installing the SKYAPI PowerShell Module
+## Installing SKYAPI PowerShell Module
 
 There are a number of different ways to [install PowerShell modules](https://docs.microsoft.com/en-us/powershell/scripting/developer/module/installing-a-powershell-module). Adjust the directions below depending on your organization's needs and policies.
 
+### Install From PowerShell Gallery
+The SKYAPI PowerShell Module is [published](https://www.powershellgallery.com/packages/SKYAPI/) in Microsoft's [PowerShell Gallery](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview). Since the SKYAPI module is currently in beta, you need to include the "-AllowPrerelease" switch when installing using the [PowerShellGet module](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview).
+
+If you are running PowerShell 6 or higher, you have a usable version of PowerShellGet.
+- PowerShell 6.0 shipped with version 1.6.0 of PowerShellGet.
+- PowerShell 7.0 shipped with version 2.2.3 of PowerShellGet.
+
+If you are running Windows PowerShell 5.1, you should install a newer version of PowerShellGet. More information from Microsoft is available [here](https://docs.microsoft.com/en-us/powershell/scripting/gallery/installing-psget). For best results, you should always install the latest supported version.
+
+Run one of the following commands from the PowerShell console for the version of PowerShell you will be using the module under:
+
+    <#
+        Install the Latest Version in the Default Location
+        In PowerShellGet 1.x versions, the default install location is AllUsers ($env:ProgramFiles\PowerShell\Modules), which requires elevation for install.
+        In PowerShellGet versions 2.0.0 and above, the default is CurrentUser (PS Desktop:$home\Documents\WindowsPowerShell\Modules or PS Core: $home\Documents\PowerShell\Modules), which does not require elevation for install.
+    #>
+    Install-Module -Name SKYAPI -AllowPrerelease
+
+    # Specify the Location to Install
+    Install-Module -Name SKYAPI -AllowPrerelease -Scope AllUsers
+    Install-Module -Name SKYAPI -AllowPrerelease -Scope CurrentUser
+
+    # Specify an Older Version Example
+    Install-Module -Name SKYAPI -AllowPrerelease -RequiredVersion 0.2.7
+
+    # Updating to the Latest Version
+    Update-Module -Name SKYAPI
+
+### Manually Install Module Files
 **Tip:** Run the following command from the version of PowerShell you plan to use to see your specific module install locations:
     
     $env:PSModulePath -split ';'
