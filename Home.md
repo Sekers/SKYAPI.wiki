@@ -149,6 +149,7 @@ You will also need to authenticate your application using an account that has ac
 1. Run the Connect-SKYAPI cmdlet with the 'ForceReauthentication' parameter: `Connect-SKYAPI -ForceReauthentication`
     - You will be asked to authenticate using the desired Blackbaud account that has access to your organization's data. Your access and refresh tokens will be stored in the file path you peviously specified and updated as necessary. If the file does not already exist, it will automatically be created.
     - This is a one-time step unless the refresh token expires (currently [365 days since the last refresh](https://developer.blackbaud.com/skyapi/docs/authorization#token-expiration)). As long as your application connects to the SKY API at least once within the window, you can access the SKY API data indefinitely or until you disconnect the application.
+    - If you need to clear the browser cache, you can do so with the 'ClearBrowserControlCache' parameter: `Connect-SKYAPI -ForceReauthentication -ClearBrowserControlCache` 
 
 # Sample Script
     # Sample Blackbaud SKY API Module Usage Script
