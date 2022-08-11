@@ -75,7 +75,7 @@ If you use the Blackbaud Education Management platform, you will need to give ad
 There are a number of different ways to [install PowerShell modules](https://docs.microsoft.com/en-us/powershell/scripting/developer/module/installing-a-powershell-module). Adjust the directions below depending on your organization's needs and policies.
 
 ### Install From PowerShell Gallery
-The SKYAPI PowerShell Module is [published](https://www.powershellgallery.com/packages/SKYAPI/) in Microsoft's [PowerShell Gallery](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview). Since the SKYAPI module is currently in beta, you need to include the "-AllowPrerelease" switch when installing using the [PowerShellGet module](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview).
+The SKYAPI PowerShell Module is [published](https://www.powershellgallery.com/packages/SKYAPI/) on Microsoft's [PowerShell Gallery](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview). Since the SKYAPI module is currently in beta, you need to include the "-AllowPrerelease" switch when installing using the [PowerShellGet module](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview).
 
 If you are running PowerShell 6 or higher, you have a usable version of PowerShellGet.
 - PowerShell 6.0 shipped with version 1.6.0 of PowerShellGet.
@@ -83,7 +83,7 @@ If you are running PowerShell 6 or higher, you have a usable version of PowerShe
 
 If you are running Windows PowerShell 5.1, you should install a newer version of PowerShellGet. More information from Microsoft is available [here](https://docs.microsoft.com/en-us/powershell/scripting/gallery/installing-psget). For best results, you should always install the latest supported version.
 
-Run one of the following commands from the PowerShell console for the version of PowerShell you will be using the module under:
+Run one of the following commands from the PowerShell console of the version of PowerShell you will be using the module under:
 
     <#
         Install the Latest Version in the Default Location
