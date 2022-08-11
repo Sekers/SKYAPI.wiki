@@ -88,7 +88,7 @@ Run one of the following commands from the PowerShell console of the version of 
     <#
         Install the Latest Version in the Default Location
         In PowerShellGet 1.x versions, the default install location is AllUsers ($env:ProgramFiles\PowerShell\Modules), which requires elevation for install.
-        In PowerShellGet versions 2.0.0 and above, the default is CurrentUser (PS Desktop:$home\Documents\WindowsPowerShell\Modules or PS Core: $home\Documents\PowerShell\Modules), which does not require elevation for install.
+        In PowerShellGet versions 2.0.0 and above, the default is CurrentUser (PS Desktop: $home\Documents\WindowsPowerShell\Modules or PS Core: $home\Documents\PowerShell\Modules), which does not require elevation for install.
     #>
     Install-Module -Name SKYAPI -AllowPrerelease
 
@@ -99,7 +99,7 @@ Run one of the following commands from the PowerShell console of the version of 
     # Specify an Older Version Example
     Install-Module -Name SKYAPI -AllowPrerelease -RequiredVersion 0.2.7
 
-    # Updating to the Latest Version
+    # Updating an Already Installed Module to the Latest Version
     Update-Module -Name SKYAPI
 
 ### Manually Install Module Files
