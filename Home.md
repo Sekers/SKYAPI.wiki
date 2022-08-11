@@ -7,7 +7,7 @@
     - [School Endpoints](#school-endpoints)
   - [Installing SKYAPI PowerShell Module](#installing-skyapi-powershell-module)
     - [Install From PowerShell Gallery](#install-from-powershell-gallery)
-    - [Manually Install the Module Files](#manually-install-module-files)
+    - [Manually Install Module Files](#manually-install-module-files)
 - [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
   - [Configuration File](#configuration-file)
   - [Tokens File](#tokens-file)
