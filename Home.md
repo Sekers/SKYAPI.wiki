@@ -6,8 +6,8 @@
   - [Authorize Blackbaud Application](#authorize-blackbaud-application)
     - [School Endpoints](#school-endpoints)
   - [Installing SKYAPI PowerShell Module](#installing-skyapi-powershell-module)
-    - [Install From PowerShell Gallery](#install-from-powershell-gallery)
-    - [Manually Install Module Files](#manually-install-module-files)
+    - [Option 1: Install From PowerShell Gallery](#option-1-install-from-powershell-gallery)
+    - [Option 2: Manually Install Module Files](#option-2-manually-install-module-files)
 - [Configure SKYAPI PowerShell Module](#configure-skyapi-powershell-module)
   - [Configuration File](#configuration-file)
   - [Tokens File](#tokens-file)
@@ -16,6 +16,7 @@
   - [Security](#security)
   - [Cmdlet Parameters](#cmdlet-parameters)
   - [Known SKY API Limitations](#known-sky-api-limitations)
+- [Troubleshooting](#troubleshooting)
 
 # Introduction
 
@@ -67,14 +68,14 @@ If you use the Blackbaud Education Management platform, you will need to give ad
 1. Make sure the account used to access your organization data is a user in your Education Management platform and that it authenticates using its Blackbaud ID.
 1. Follow the instructions at [https://developer.blackbaud.com/skyapi/apis/school/roles-tasks](https://developer.blackbaud.com/skyapi/apis/school/roles-tasks) to give the necessary roles for this user to have access to the School API endpoints and the necessary data (some endpoints require additional role permissions such as Academic Group Manager or Schedule Manager). For example, you may decide to add your account to the following roles:
     - SKY API Data Sync
-    - All School
     - Academic Group Manager
+    - Advisory Group Manager
 
 ## Installing SKYAPI PowerShell Module
 
 There are a number of different ways to [install PowerShell modules](https://docs.microsoft.com/en-us/powershell/scripting/developer/module/installing-a-powershell-module). Adjust the directions below depending on your organization's needs and policies.
 
-### Install From PowerShell Gallery
+### Option 1: Install From PowerShell Gallery
 The SKYAPI PowerShell Module is [published](https://www.powershellgallery.com/packages/SKYAPI/) on Microsoft's [PowerShell Gallery](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview). Since the SKYAPI module is currently in beta, you need to include the "-AllowPrerelease" switch when installing using the [PowerShellGet module](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview).
 
 If you are running PowerShell 6 or higher, you have a usable version of PowerShellGet.
@@ -102,7 +103,7 @@ Run one of the following commands from the PowerShell console of the version of 
     # Update an Already Installed Module to the Latest Version
     Update-Module -Name SKYAPI
 
-### Manually Install Module Files
+### Option 2: Manually Install Module Files
 **Tip:** Run the following command from the version of PowerShell you plan to use to see your specific module install locations:
     
     $env:PSModulePath -split ';'
@@ -187,3 +188,11 @@ The [SKY API](https://developer.blackbaud.com/skyapi/apis) has some shortcomings
 
 - School Section API endpoints only return Academic sections. You can retrieve basic information for Activity or Advisory sections using Get-SchoolActivityListBySchoolLevel and Get-SchoolAdvisoryListBySchoolLevel or if you need more detailed information by using the Get-SchoolList cmdlet. Don't forget to give the SKY API role(s) access to the list you are pulling data from if you use Get-SchoolList.
 - Get-SchoolStudentEnrollmentList only lists the head teacher (no co-teachers) and only their first and last name (no user ID). You will need to pull the information using other Get-SchoolSection* cmdlets.
+
+# Troubleshooting
+
+**Issue:** I am receiving an error message similar to "you do not have access to this route" with an error code of "401".  
+**Resolution:** The account you are connecting to the API with does not have the necessary access to retrieve the requested data. For example, when using the School API, you may need to give the Blackbaud account access to the "SKY API Data Sync", "Academic Group Manager", and "Advisory Group Manager" roles. See [School Endpoints](#school-endpoints) for more information. You can connect a different account by running Connect-SKYAPI again with the -ForceReauthentication and optionally the ClearBrowserControlCache switches.
+
+**Issue:** When connecting to the API and the Microsoft Webview is being loaded, you receive an error message similar to "Add-Type : Could not load file or assemnly" with an error code of "Exception from HRESULT: 0x80131515".  
+**Resolution:** The SKYAPI module was installed manually by being downloaded from the internet. You need to unblock the downloaded ZIP file before copying over the module files to your installation directory. We recommend deleting the module file and following the [module installation instructions above](#installing-skyapi-powershell-module).
