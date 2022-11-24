@@ -31,3 +31,5 @@
 - [Get-SchoolUserExtendedList](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersExtendedGet)
 - [Get-SchoolUserList](https://developer.sky.blackbaud.com/docs/services/school/operations/v1usersget)
 - [Get-SchoolYearList](https://developer.sky.blackbaud.com/docs/services/school/operations/v1yearsget)
+- [New-SchoolEventsCategory](https://developer.sky.blackbaud.com/docs/services/school/operations/V1EventsCategoriesPost)
+- [Update-SchoolUser](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersPatch)
