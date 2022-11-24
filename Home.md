@@ -24,7 +24,7 @@ PowerShell Module for the [Blackbaud SKY API](https://developer.blackbaud.com/sk
 
 # API Endpoints
 
-At present, this module is focused on retrieving information from the Blackbaud SKY API [School API](https://developer.blackbaud.com/skyapi/apis/school). However, it has been built so that other SKY API endpoints can easily be added in.
+At present, this module is focused on working with the Blackbaud SKY API [Education Management School API](https://developer.blackbaud.com/skyapi/apis/school). However, it has been built so that other SKY API endpoints can easily be added in (Raiser's Edge NXT, Financial Edge NXT, Church Management, etc.).
 
 Future releases will add support for data creation, updates, and deletions.
 
