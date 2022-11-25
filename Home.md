@@ -74,7 +74,7 @@ If you use the Blackbaud Education Management platform, you will need to give ad
 There are a number of different ways to [install PowerShell modules](https://docs.microsoft.com/en-us/powershell/scripting/developer/module/installing-a-powershell-module). Adjust the directions below depending on your organization's needs and policies.
 
 ### Option 1: Install From PowerShell Gallery
-The SKYAPI PowerShell Module is [published](https://www.powershellgallery.com/packages/SKYAPI/) on Microsoft's [PowerShell Gallery](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview). Since the SKYAPI module is currently in beta, you need to include the "-AllowPrerelease" switch when installing using the [PowerShellGet module](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview).
+The SKYAPI PowerShell Module is [published](https://www.powershellgallery.com/packages/SKYAPI/) on Microsoft's central repository for PowerShell content called the [PowerShell Gallery](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview). PowerShell comes with the [PowerShellGet module](https://docs.microsoft.com/en-us/powershell/scripting/gallery/overview), which is used to install packages from the PowerShell Gallery.
 
 If you are running PowerShell 6 or higher, you have a usable version of PowerShellGet.
 - PowerShell 6.0 shipped with version 1.6.0 of PowerShellGet.
@@ -89,14 +89,14 @@ Run one of the following commands from the PowerShell console of the version of 
         In PowerShellGet 1.x versions, the default install location is AllUsers ($env:ProgramFiles\PowerShell\Modules), which requires elevation for install.
         In PowerShellGet versions 2.0.0 and above, the default is CurrentUser (PS Desktop: $home\Documents\WindowsPowerShell\Modules or PS Core: $home\Documents\PowerShell\Modules), which does not require elevation for install.
     #>
-    Install-Module -Name SKYAPI -AllowPrerelease
+    Install-Module -Name SKYAPI
 
     # Specify the Location to Install
-    Install-Module -Name SKYAPI -AllowPrerelease -Scope AllUsers
-    Install-Module -Name SKYAPI -AllowPrerelease -Scope CurrentUser
+    Install-Module -Name SKYAPI -Scope AllUsers
+    Install-Module -Name SKYAPI -Scope CurrentUser
 
     # Specify an Older Version Example
-    Install-Module -Name SKYAPI -AllowPrerelease -RequiredVersion 0.2.7
+    Install-Module -Name SKYAPI -RequiredVersion 0.3.0
 
     # Update an Already Installed Module to the Latest Version
     Update-Module -Name SKYAPI
