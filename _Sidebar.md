@@ -15,6 +15,7 @@
 - [Get-SchoolAdvisoryBySchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AdvisoriesSectionsGet)
 - [Get-SchoolCourse](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsCoursesGet)
 - [Get-SchoolDepartment](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsDepartmentsGet)
+- [Get-SchoolEnrollment](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersEnrollmentsGet)
 - [Get-SchoolGradeLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/v1gradelevelsget)
 - [Get-SchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/v1levelsget)
 - [Get-SchoolList](https://developer.sky.blackbaud.com/docs/services/school/operations/V1ListsAdvancedByList_idGet)
