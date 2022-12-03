@@ -28,7 +28,7 @@ This module started out with a focus on working with the Blackbaud SKY API [Educ
 
 ## Currently Supported SKY API Endpoints
 
-See the sidebar for a list of supported Blackbaud SKY API endpoints. Examples are included in the [Sample Usage Scripts folder](https://github.com/Sekers/SKYAPI/tree/master/Sample_Usage_Scripts).
+See the sidebar for a list of supported Blackbaud SKY API endpoints. Examples are included in the [Sample Usage Scripts folder](https://github.com/Sekers/SKYAPI/tree/master/Sample_Usage_Scripts) as well as in the comment-based help for each function/cmdlet (e.g., Get-Help Connect-SKYAPI).
 
 # Getting Started
 
