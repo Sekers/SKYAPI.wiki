@@ -57,5 +57,6 @@
 - [Get-SchoolYear](https://developer.sky.blackbaud.com/docs/services/school/operations/v1yearsget)
 - [New-SchoolEventCategory](https://developer.sky.blackbaud.com/docs/services/school/operations/V1EventsCategoriesPost)
 - [New-SchoolUserPhone](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idPhonesPost)
+- [Remove-SchoolUserRelationship](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idRelationshipsDelete)
 - [Set-SchoolUserRelationship](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idRelationshipsPost)
 - [Update-SchoolUser](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersPatch)
