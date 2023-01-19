@@ -22,7 +22,10 @@
 ### School
 - [Get-SchoolActivityBySchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/V1ActivitiesSectionsGet)
 - [Get-SchoolAdvisoryBySchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AdvisoriesSectionsGet)
+- [Get-SchoolAssignmentBySection](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsSectionsBySection_idAssignmentsGet)
+- [Get-SchoolAssignmentByStudent](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsByStudent_idAssignmentsGet)
 - [Get-SchoolCourse](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsCoursesGet)
+- [Get-SchoolCycleBySection](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsSectionsBySection_idCyclesGet)
 - [Get-SchoolDepartment](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsDepartmentsGet)
 - [Get-SchoolEnrollment](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersEnrollmentsGet)
 - [Get-SchoolGradeLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/v1gradelevelsget)
@@ -56,6 +59,7 @@
 - [Get-SchoolVenueBuilding](https://developer.sky.blackbaud.com/docs/services/school/operations/V1VenuesBuildingsGet)
 - [Get-SchoolYear](https://developer.sky.blackbaud.com/docs/services/school/operations/v1yearsget)
 - [New-SchoolEventCategory](https://developer.sky.blackbaud.com/docs/services/school/operations/V1EventsCategoriesPost)
+- [New-SchoolUserOccupation](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idOccupationsPost)
 - [New-SchoolUserPhone](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idPhonesPost)
 - [Remove-SchoolUserRelationship](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idRelationshipsDelete)
 - [Set-SchoolUserRelationship](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idRelationshipsPost)
