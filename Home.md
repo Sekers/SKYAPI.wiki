@@ -167,7 +167,10 @@ You will also need to authenticate your application using an account that has ac
     Connect-SKYAPI
 
     # Now you are ready to run the cmdlets.
-    Get-SchoolLevelList
+    Get-SchoolLevel
+
+    # Most endpoints also support the 'ReturnRaw' switch parameter to return the original JSON response from the Blackbaud SKY API.
+    Get-SchoolLevel -ReturnRaw
 
 # Other Notes
 
@@ -184,7 +187,7 @@ The majority of the SKYAPI module's cmdlets adhere to Microsoft's [Strongly Enco
 
 The [SKY API](https://developer.blackbaud.com/skyapi/apis) has some shortcomings. Especially for the [School API](https://developer.blackbaud.com/skyapi/apis/school), there are some known limitations.
 
-- School Section API endpoints only return Academic sections. You can retrieve basic information for Activity or Advisory sections using Get-SchoolActivityListBySchoolLevel and Get-SchoolAdvisoryListBySchoolLevel or if you need more detailed information by using the Get-SchoolList cmdlet. Don't forget to give the SKY API role(s) access to the list you are pulling data from if you use Get-SchoolList.
+- Get-SchoolSection* API endpoints only return Academic sections. You can retrieve basic information for Activity or Advisory sections using Get-SchoolActivityListBySchoolLevel and Get-SchoolAdvisoryListBySchoolLevel or, if you need more detailed information, by using the Get-SchoolList cmdlet. Don't forget to give the SKY API role(s) access to the list you are pulling data from if you use Get-SchoolList.
 - Get-SchoolStudentEnrollmentList only lists the head teacher (no co-teachers) and only their first and last name (no user ID). You will need to pull the information using other Get-SchoolSection* cmdlets.
 
 # Troubleshooting
