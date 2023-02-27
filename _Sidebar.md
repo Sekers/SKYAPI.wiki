@@ -35,6 +35,7 @@
 - [Get-SchoolNewsCategory](https://developer.sky.blackbaud.com/docs/services/school/operations/V1ContentNewsCategoriesGet)
 - [Get-SchoolNewsItem](https://developer.sky.blackbaud.com/docs/services/school/operations/V1ContentNewsItemsGet)
 - [Get-SchoolOfferingType](https://developer.sky.blackbaud.com/docs/services/school/operations/v1offeringtypesget)
+- [Get-SchoolResourceBoard](https://developer.sky.blackbaud.com/docs/services/school/operations/V1ContentResourcesGet)
 - [Get-SchoolRole](https://developer.sky.blackbaud.com/docs/services/school/operations/v1rolesget)
 - [Get-SchoolSchedulesMeeting](https://developer.sky.blackbaud.com/docs/services/school/operations/V1SchedulesMeetingsGet)
 - [Get-SchoolSectionBySchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsSectionsGet)
