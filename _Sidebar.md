@@ -40,6 +40,7 @@
 - [Get-SchoolSectionBySchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsSectionsGet)
 - [Get-SchoolSectionByStudent](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsStudentByStudent_idSectionsGet)
 - [Get-SchoolSectionByTeacher](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsTeachersByTeacher_idSectionsGet)
+- [Get-SchoolSession](https://developer.sky.blackbaud.com/docs/services/school/operations/V1SessionsGet)
 - [Get-SchoolStudentBySection](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsSectionsBySection_idStudentsGet)
 - [Get-SchoolStudentEnrollment](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsEnrollmentsByUser_idGet)
 - [Get-SchoolTerm](https://developer.sky.blackbaud.com/docs/services/school/operations/v1termsget)
