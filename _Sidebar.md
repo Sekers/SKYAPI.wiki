@@ -37,7 +37,7 @@
 - [Get-SchoolOfferingType](https://developer.sky.blackbaud.com/docs/services/school/operations/v1offeringtypesget)
 - [Get-SchoolResourceBoard](https://developer.sky.blackbaud.com/docs/services/school/operations/V1ContentResourcesGet)
 - [Get-SchoolRole](https://developer.sky.blackbaud.com/docs/services/school/operations/v1rolesget)
-- [Get-SchoolSchedulesMeeting](https://developer.sky.blackbaud.com/docs/services/school/operations/V1SchedulesMeetingsGet)
+- [Get-SchoolScheduleMeeting](https://developer.sky.blackbaud.com/docs/services/school/operations/V1SchedulesMeetingsGet)
 - [Get-SchoolSectionBySchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsSectionsGet)
 - [Get-SchoolSectionByStudent](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsStudentByStudent_idSectionsGet)
 - [Get-SchoolSectionByTeacher](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsTeachersByTeacher_idSectionsGet)
