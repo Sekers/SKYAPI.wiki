@@ -128,7 +128,7 @@ You will need to store a configuration file in a _secure_ location accessible by
         "client_id":  "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
         "client_secret":  "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
         "redirect_uri":  "http://localhost:5000/auth/callback",
-        "authorize_uri":  "https://oauth2.sky.blackbaud.com/authorization",
+        "authorize_uri":  "https://app.blackbaud.com/oauth/authorize",
         "token_uri":  "https://oauth2.sky.blackbaud.com/token"
     }
 
