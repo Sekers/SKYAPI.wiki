@@ -21,7 +21,11 @@
 
 ### School
 - [Get-SchoolActivityBySchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/V1ActivitiesSectionsGet)
+- [Get-SchoolActivityRoster](https://developer.sky.blackbaud.com/api#api=school&operation=V1ActivitiesRostersGet)
+- [Get-SchoolAdmissionCandidate](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AdmissionsCandidatesGet)
+- [Get-SchoolAdmissionStatus](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AdmissionsStatusGet)
 - [Get-SchoolAdvisoryBySchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AdvisoriesSectionsGet)
+- [Get-SchoolAdvisoryRoster](https://developer.sky.blackbaud.com/api#api=school&operation=V1AdvisoriesRostersGet)
 - [Get-SchoolAssignmentBySection](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsSectionsBySection_idAssignmentsGet)
 - [Get-SchoolAssignmentByStudent](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsByStudent_idAssignmentsGet)
 - [Get-SchoolCourse](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsCoursesGet)
@@ -37,6 +41,7 @@
 - [Get-SchoolOfferingType](https://developer.sky.blackbaud.com/docs/services/school/operations/v1offeringtypesget)
 - [Get-SchoolResourceBoard](https://developer.sky.blackbaud.com/docs/services/school/operations/V1ContentResourcesGet)
 - [Get-SchoolRole](https://developer.sky.blackbaud.com/docs/services/school/operations/v1rolesget)
+- [Get-SchoolRoster](https://developer.sky.blackbaud.com/api#api=school&operation=V1AcademicsRostersGet)
 - [Get-SchoolScheduleMeeting](https://developer.sky.blackbaud.com/docs/services/school/operations/V1SchedulesMeetingsGet)
 - [Get-SchoolSectionBySchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsSectionsGet)
 - [Get-SchoolSectionByStudent](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsStudentByStudent_idSectionsGet)
