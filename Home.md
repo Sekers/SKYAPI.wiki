@@ -68,6 +68,7 @@ If you use the Blackbaud Education Management platform, you will need to give ad
     - SKY API Data Sync
     - Academic Group Manager
     - Advisory Group Manager
+1. Please note that historically some SKY API endpoints required SKY API Basic or SKY API Data Sync roles, but the Blackbaud SKY API Team has been migrating endpoints permissions away from requiring those special roles for accessing through the API and simply relying on the manager type roles you are assigned within the application for permission. While many of the endpoints no longer require either of those roles, some have not been updated yet and still list the roles as being required. Until all endpoint permissions are updated the roles may still be required to access some endpoints.
 
 ## Installing SKYAPI PowerShell Module
 
