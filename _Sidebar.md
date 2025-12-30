@@ -8,18 +8,29 @@
 - Set-SKYAPITokensFilePath
 - Get-SKYAPIConfig
 - Set-SKYAPIConfig
+- Remove-SKYAPIConfig
 - Connect-SKYAPI
+- Disconnect-SKYAPI
 - Get-SKYAPIContext
 
 # Endpoints
 
-### Raiser's Edge
+### Raiser's Edge NXT
 - [Get-ReConstituentRatingSource](https://developer.sky.blackbaud.com/docs/services/56b76470069a0509c8f1c5b3/operations/ListRatingSources)
 - [Get-ReConstituentRelationshipType](https://developer.sky.blackbaud.com/docs/services/56b76470069a0509c8f1c5b3/operations/ListRelationshipTypes)
 - [Get-ReConstituentSuffix](https://developer.sky.blackbaud.com/docs/services/56b76470069a0509c8f1c5b3/operations/ListSuffixes)
 - [Get-ReConstituentTitle](https://developer.sky.blackbaud.com/docs/services/56b76470069a0509c8f1c5b3/operations/ListTitles)
 
-### School
+### Education Management - Enrollment Management
+- [Get-EnrollmentCandidate](https://developer.sky.blackbaud.com/api#api=afe-edems&operation=V1CandidatesByCandidate_idGet)
+- [Get-EnrollmentStatusType](https://developer.sky.blackbaud.com/api#api=afe-edems&operation=V1TypesCandidatestatusesGet)
+
+### Education Management - OneRoster (v1.1 API)
+- [Get-OrOrg](https://developer.sky.blackbaud.com/api#api=afe-rostr&operation=getAllOrgs)
+- [Get-OrSchool](https://developer.sky.blackbaud.com/api#api=afe-rostr&operation=getAllSchools)
+
+### Education Management - School
+- [Connect-SchoolUserBBID](https://developer.sky.blackbaud.com/api#api=afe-edcor&operation=V1UsersBbidConnectPatch)
 - [Get-SchoolActivityBySchoolLevel](https://developer.sky.blackbaud.com/docs/services/school/operations/V1ActivitiesSectionsGet)
 - [Get-SchoolActivityRoster](https://developer.sky.blackbaud.com/api#api=school&operation=V1ActivitiesRostersGet)
 - [Get-SchoolAdmissionCandidate](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AdmissionsCandidatesGet)
@@ -29,6 +40,7 @@
 - [Get-SchoolAssignmentBySection](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsSectionsBySection_idAssignmentsGet)
 - [Get-SchoolAssignmentByStudent](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsByStudent_idAssignmentsGet)
 - [Get-SchoolCourse](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsCoursesGet)
+- [Get-SchoolCustomField](https://developer.sky.blackbaud.com/api#api=school&operation=V1CustomfieldsGet)
 - [Get-SchoolCycleBySection](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsSectionsBySection_idCyclesGet)
 - [Get-SchoolDepartment](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsDepartmentsGet)
 - [Get-SchoolEnrollment](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersEnrollmentsGet)
@@ -51,11 +63,14 @@
 - [Get-SchoolStudentEnrollment](https://developer.sky.blackbaud.com/docs/services/school/operations/V1AcademicsEnrollmentsByUser_idGet)
 - [Get-SchoolTerm](https://developer.sky.blackbaud.com/docs/services/school/operations/v1termsget)
 - [Get-SchoolTimeZone](https://developer.sky.blackbaud.com/docs/services/school/operations/V1TimezoneGet)
+- [Get-SchoolTypeTable](https://developer.sky.blackbaud.com/api#api=school&operation=V1TypesTablesGet)
+- [Get-SchoolTypeTableValue](https://developer.sky.blackbaud.com/api#api=school&operation=V1TypesTablevaluesGet)
 - [Get-SchoolUser](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idGet)
 - [Get-SchoolUserAddress](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idAddressesGet)
 - [Get-SchoolUserAddressType](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersAddresstypesGet)
 - [Get-SchoolUserBBIDStatus](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersBbidstatusGet)
 - [Get-SchoolUserByRole](https://developer.sky.blackbaud.com/docs/services/school/operations/v1usersget)
+- [Get-SchoolUserCustomFieldsByBaseRole](https://developer.sky.blackbaud.com/api#api=school&operation=V1UsersCustomfieldsGet)
 - [Get-SchoolUserEducation](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idEducationGet)
 - [Get-SchoolUserEmployment](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersByUser_idEmploymentGet)
 - [Get-SchoolUserExtended](https://developer.sky.blackbaud.com/docs/services/school/operations/V1UsersExtendedByUser_idGet)
