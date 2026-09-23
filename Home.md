@@ -28,7 +28,7 @@ This module started out with a focus on working with the Blackbaud SKY API [Educ
 
 ## Currently Supported SKY API Endpoints
 
-See the sidebar for a list of supported Blackbaud SKY API endpoints. Examples are included in the [Sample Usage Scripts folder](https://github.com/Sekers/SKYAPI/tree/master/Sample_Usage_Scripts) as well as in the comment-based help for each function/cmdlet (e.g., Get-Help Connect-SKYAPI).
+See the sidebar for a list of supported Blackbaud SKY API endpoints. Examples are included in the [Sample Usage Scripts folder](https://github.com/Sekers/SKYAPI/tree/main/Sample_Usage_Scripts) as well as in the comment-based help for each function/cmdlet (e.g., Get-Help Connect-SKYAPI).
 
 # Getting Started
 
@@ -107,7 +107,7 @@ Run one of the following commands from the PowerShell console of the version of 
     
     $env:PSModulePath -split ';'
 
-1. Clone or [download](https://github.com/Sekers/SKYAPI/archive/master.zip) the repo.
+1. Clone or [download](https://github.com/Sekers/SKYAPI/archive/main.zip) the repo.
 1. Since the file was downloaded from the internet, if necessary, unblock the ZIP file using Windows Explorer (right-click on the ZIP file and select Properties) or the [Unblock-File](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/unblock-file) cmdlet.
 1. Copy the **SKYAPI** folder to the location you desire. Below are some example locations.
     - PowerShell Desktop (5.1)
